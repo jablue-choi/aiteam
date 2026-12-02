@@ -1,0 +1,8 @@
+name = "dooray-watch-relay"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+# KV 네임스페이스 id 는 'npx wrangler kv namespace create RELAY' 결과로 채운다
+[[kv_namespaces]]
+binding = "RELAY"
+id = "b343ce5116964ff180cf914407b78cd9"
